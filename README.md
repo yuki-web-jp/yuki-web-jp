@@ -11,8 +11,8 @@
 ### 制作例
 | | |
 |---|---|
-| [高級ネイルアトリエ NOIRÉ](https://yuukibsluv0315-ops.github.io/noire/) | 開いた瞬間の動きと、爪のつやの光（コンセプト作品） |
-| [作品一覧と料金](https://yuukibsluv0315-ops.github.io/) | ネイル・美容室・エステ・宿・鮨屋・理容室 |
+| [高級ネイルアトリエ NOIRÉ](https://yuki-web-jp.github.io/noire/) | 開いた瞬間の動きと、爪のつやの光（コンセプト作品） |
+| [作品一覧と料金](https://yuki-web-jp.github.io/) | ネイル・美容室・エステ・宿・鮨屋・理容室 |
 
 「コンセプト作品」は、架空のお店を想定して作ったものです。
 
